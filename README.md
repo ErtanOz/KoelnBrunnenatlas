@@ -31,6 +31,10 @@ Die Datei [`index.html`](index.html) einfach im
 Browser öffnen – keine Installation nötig. Für die Foto- und Karten-Funktionen
 wird eine Internetverbindung benötigt.
 
+## Verwandte Projekte
+
+- [10-Minuten-Karte (#30DayMapChallenge 2025, Tag 13)](https://ertanoz.github.io/30DayMapChallenge-2025/Day_13_10_minutes_Map/Day_13_10minutesMap_Mobile.html)
+
 ## Lizenz
 
 [Apache License 2.0](LICENSE)
